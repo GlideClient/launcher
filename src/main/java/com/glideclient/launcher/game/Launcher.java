@@ -1,8 +1,10 @@
 package com.glideclient.launcher.game;
 
 import com.glideclient.launcher.files.Files;
-import com.glideclient.launcher.types.json.*;
-import com.glideclient.launcher.types.json.mojang.MojangClientVersion;
+import com.glideclient.launcher.types.json.ClientVersion;
+import com.glideclient.launcher.types.json.JavaManifest;
+import com.glideclient.launcher.types.json.LauncherConfig;
+import com.glideclient.launcher.types.json.VersionManifest;
 import com.glideclient.launcher.types.json.mojang.MojangVersionEntry;
 import com.glideclient.launcher.types.json.mojang.MojangVersionJson;
 import com.glideclient.launcher.types.json.mojang.MojangVersionManifest;

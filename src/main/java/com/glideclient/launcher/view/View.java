@@ -2,7 +2,6 @@ package com.glideclient.launcher.view;
 
 import com.glideclient.launcher.event.Event;
 
-import java.util.ArrayList;
 import java.util.List;
 
 public abstract class View {

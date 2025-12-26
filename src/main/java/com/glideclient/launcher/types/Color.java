@@ -1,6 +1,5 @@
 package com.glideclient.launcher.types;
 
-import io.github.humbleui.skija.BlendMode;
 import io.github.humbleui.skija.Paint;
 
 public record Color(float r, float g, float b, float a) {

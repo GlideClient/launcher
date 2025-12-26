@@ -12,16 +12,12 @@ import com.glideclient.launcher.res.Images;
 import com.glideclient.launcher.types.Alignment;
 import com.glideclient.launcher.types.Color;
 import com.glideclient.launcher.types.Rect;
-import com.glideclient.launcher.types.json.LauncherConfig;
-import com.glideclient.launcher.types.json.VersionManifest;
 import com.glideclient.launcher.ui.Graphics;
 import com.glideclient.launcher.view.widgets.Button;
 import com.glideclient.launcher.view.widgets.ButtonStyle;
-import com.glideclient.launcher.web.Web;
 import com.glideclient.launcher.window.Window;
 
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
 
 public class MainView extends View {

@@ -10,7 +10,7 @@ import java.util.stream.Collectors;
 
 public class Input {
     private static Map<Key, Boolean> keys;
-    private static boolean[] buttons = new boolean[256];
+    private static final boolean[] buttons = new boolean[256];
 
     private static double mouseX = 0;
     private static double mouseY = 0;

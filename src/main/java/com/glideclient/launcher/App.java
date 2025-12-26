@@ -67,9 +67,7 @@ public class App {
 
     public void handleEventsSDL(SDL_Event event) {
         switch (event.key().type()) {
-            case SDLEvents.SDL_EVENT_QUIT -> {
-                window.closeWindow();
-            }
+            case SDLEvents.SDL_EVENT_QUIT -> window.closeWindow();
             case SDLEvents.SDL_EVENT_KEY_DOWN -> {
                 SDL_KeyboardEvent keyEvent = event.key();
                 eventQueue.add(new KeyEvent(Keys.fromCode(keyEvent.key()), KeyAction.PRESSED));

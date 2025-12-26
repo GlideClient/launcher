@@ -1,7 +1,7 @@
 package com.glideclient.launcher.res;
 
 public class Icons {
-    public class GlIconic {
+    public static class GlIconic {
         public static final String GLIDE = "A";
         public static final String APPLE = "B";
         public static final String LINUX = "C";
@@ -28,7 +28,7 @@ public class Icons {
         public static final String TERMINAL = "}";
     }
 
-    public class Fluent {
+    public static class Fluent {
         public static final String ACCESS_TIME_24 = "\uF101";
         public static final String ACCESSIBILITY_16 = "\uF102";
         public static final String ACCESSIBILITY_20 = "\uF103";

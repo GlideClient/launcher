@@ -3,11 +3,11 @@ package com.glideclient.launcher.web;
 import com.glideclient.launcher.files.Files;
 import com.glideclient.launcher.game.Launcher;
 import com.glideclient.launcher.types.json.mojang.AssetIndex;
-import com.glideclient.launcher.web.Web;
 
 import java.net.URI;
 import java.nio.file.Path;
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 public class AssetDownloader {

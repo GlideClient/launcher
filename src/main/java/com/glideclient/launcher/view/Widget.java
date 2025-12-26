@@ -4,7 +4,6 @@ import com.glideclient.launcher.event.Event;
 import com.glideclient.launcher.event.MouseEvent;
 import com.glideclient.launcher.types.Rect;
 import com.glideclient.launcher.window.Input;
-import io.github.humbleui.skija.Canvas;
 
 import java.util.ArrayList;
 import java.util.List;

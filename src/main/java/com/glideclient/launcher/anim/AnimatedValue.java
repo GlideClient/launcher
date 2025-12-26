@@ -5,7 +5,6 @@ import com.glideclient.launcher.types.Color;
 public class AnimatedValue {
     private float value;
     private float target;
-    private float velocity = 0;
     private Easing easing = Easing.QUAD_OUT;
     private float duration = 0.2f; // default 200ms
     private float elapsed = 0;
@@ -86,16 +85,6 @@ public class AnimatedValue {
 
     public boolean isAnimating() {
         return animating;
-    }
-
-    // Utility for color interpolation
-    public static Color lerpColor(Color from, Color to, float t) {
-        return new Color(
-                from.r() + (to.r() - from.r()) * t,
-                from.g() + (to.g() - from.g()) * t,
-                from.b() + (to.b() - from.b()) * t,
-                from.a() + (to.a() - from.a()) * t
-        );
     }
 }
 

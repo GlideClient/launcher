@@ -45,7 +45,6 @@ public class ButtonStyle {
 
     public ButtonStyle() {}
 
-    // Fluent setters for easy chaining
     public ButtonStyle backgroundColor(Color color) { this.backgroundColor = color; return this; }
     public ButtonStyle backgroundColorHovered(Color color) { this.backgroundColorHovered = color; return this; }
     public ButtonStyle backgroundColorPressed(Color color) { this.backgroundColorPressed = color; return this; }
@@ -93,41 +92,5 @@ public class ButtonStyle {
         return this;
     }
     public ButtonStyle iconTextGap(float gap) { this.iconTextGap = gap; return this; }
-
-    // Preset styles
-    public static ButtonStyle primary() {
-        return new ButtonStyle()
-                .backgroundColor(Color.fromHex(0xFF2563EB))
-                .backgroundColorHovered(Color.fromHex(0xFF3B82F6))
-                .backgroundColorPressed(Color.fromHex(0xFF1D4ED8))
-                .cornerRadius(8f);
-    }
-
-    public static ButtonStyle secondary() {
-        return new ButtonStyle()
-                .backgroundColor(Color.fromHex(0xFF374151))
-                .backgroundColorHovered(Color.fromHex(0xFF4B5563))
-                .backgroundColorPressed(Color.fromHex(0xFF1F2937))
-                .cornerRadius(8f);
-    }
-
-    public static ButtonStyle ghost() {
-        return new ButtonStyle()
-                .backgroundColor(Color.fromHex(0x00000000))
-                .backgroundColorHovered(Color.fromHex(0x20FFFFFF))
-                .backgroundColorPressed(Color.fromHex(0x10FFFFFF))
-                .cornerRadius(8f);
-    }
-
-    public static ButtonStyle outline() {
-        return new ButtonStyle()
-                .backgroundColor(Color.fromHex(0x00000000))
-                .backgroundColorHovered(Color.fromHex(0x10FFFFFF))
-                .backgroundColorPressed(Color.fromHex(0x05FFFFFF))
-                .borderWidth(1f)
-                .borderColor(Color.fromHex(0xFF555555))
-                .borderColorHovered(Color.fromHex(0xFF777777))
-                .cornerRadius(8f);
-    }
 }
 

@@ -39,11 +39,10 @@ public class Animation {
     public void update(float delta) {
         if (!running || finished) return;
 
-        // Handle delay
         if (delay > 0) {
             delay -= delta;
             if (delay > 0) return;
-            delta = -delay; // remaining delta after delay
+            delta = -delay;
             delay = 0;
             if (onStart != null) onStart.run();
         }
@@ -84,7 +83,6 @@ public class Animation {
         }
     }
 
-    // Control methods
     public Animation start() {
         running = true;
         finished = false;
@@ -126,7 +124,6 @@ public class Animation {
         return this;
     }
 
-    // Configuration (fluent API)
     public Animation from(float from) {
         this.from = from;
         this.current = from;
@@ -164,7 +161,6 @@ public class Animation {
         return this;
     }
 
-    // Callbacks
     public Animation onUpdate(Consumer<Float> onUpdate) {
         this.onUpdate = onUpdate;
         return this;
@@ -180,7 +176,6 @@ public class Animation {
         return this;
     }
 
-    // Getters
     public float getValue() {
         return current;
     }

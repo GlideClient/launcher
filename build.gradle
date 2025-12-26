@@ -1,0 +1,47 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'com.glideclient'
+version = '1.0-SNAPSHOT'
+
+application {
+    mainClass = 'com.glideclient.launcher.main.Main'
+}
+
+repositories {
+    mavenCentral()
+    maven { url "https://central.sonatype.com/repository/maven-snapshots" }
+}
+
+dependencies {
+    implementation platform("org.lwjgl:lwjgl-bom:3.4.0-SNAPSHOT")
+
+    def natives = [
+            "natives-linux",
+            "natives-linux-arm64",
+            "natives-macos",
+            "natives-macos-arm64",
+            "natives-windows",
+    ]
+
+    implementation "org.lwjgl:lwjgl"
+    implementation "org.lwjgl:lwjgl-opengl"
+    implementation "org.lwjgl:lwjgl-stb"
+    implementation "org.lwjgl:lwjgl-sdl"
+    natives.forEach {
+        implementation "org.lwjgl:lwjgl::${it}"
+        implementation "org.lwjgl:lwjgl-opengl::${it}"
+        implementation "org.lwjgl:lwjgl-stb::${it}"
+        implementation "org.lwjgl:lwjgl-sdl::${it}"
+    }
+
+    implementation("io.github.humbleui:skija-windows-x64:0.143.5")
+    implementation("io.github.humbleui:skija-linux-x64:0.143.5")
+    implementation("io.github.humbleui:skija-linux-arm64:0.143.5")
+    implementation("io.github.humbleui:skija-macos-x64:0.143.5")
+    implementation("io.github.humbleui:skija-macos-arm64:0.143.5")
+
+    implementation 'tools.jackson.core:jackson-databind:3.0.0'
+}
